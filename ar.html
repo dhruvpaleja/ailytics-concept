@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ailytics | مراقبة السلامة بالفيديو والذكاء الاصطناعي (concept by Dhruv Paleja)</title>
+<meta name="robots" content="noindex,nofollow">
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#27405d;--teal:#34c1c4;--teal-d:#1f9ea1;--slate:#52667d;--mist:#eaf0f6;--line:#e3e9f0}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--navy);font-family:"IBM Plex Sans Arabic",Switzer,system-ui,sans-serif;line-height:1.7}
+.latin{font-family:Switzer,system-ui,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.banner{background:var(--navy);color:#fff;text-align:center;font-size:14px;padding:9px 16px}
+.banner a{color:var(--teal);text-decoration:none;font-weight:600;margin-inline-start:8px}
+nav{border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+nav img{height:40px;display:block}
+.links{display:flex;gap:30px;font-size:15px;color:var(--slate)}
+.right{display:flex;align-items:center;gap:18px}
+.lang{display:flex;gap:4px;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang span{padding:3px 10px;border-radius:999px;color:var(--slate)}
+.lang .on{background:var(--navy);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;padding:10px 20px;border-radius:999px;font-size:15px}
+.btn.ghost{background:#fff;color:var(--navy);border:1px solid #cfd8e2}
+.hero{text-align:center;padding:56px 0 26px;background:radial-gradient(#e6edf4 1px,transparent 1px) 0 0/22px 22px}
+.eyebrow{font-size:14px;letter-spacing:.02em;color:var(--slate);font-weight:600}
+h1{font-size:58px;line-height:1.25;margin:14px auto 16px;font-weight:700;max-width:900px}
+h1 em{font-style:normal;color:var(--teal-d);display:block}
+.lede{font-size:18px;color:var(--slate);max-width:700px;margin:0 auto 26px}
+.ctas{display:flex;gap:12px;justify-content:center}
+.demo{max-width:980px;margin:34px auto 0;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 30px 70px -35px rgba(39,64,93,.55);border:1px solid var(--line)}
+.demo img{width:100%;display:block;filter:saturate(.9)}
+.cam{position:absolute;top:14px;inset-inline-start:14px;background:rgba(10,20,32,.72);color:#fff;font-size:13px;padding:5px 12px;border-radius:999px;display:flex;gap:8px;align-items:center}
+.dot{width:8px;height:8px;border-radius:50%;background:#ff4d4d;animation:p 1.2s infinite}
+@keyframes p{50%{opacity:.25}}
+.box{position:absolute;border:2.5px solid var(--teal);border-radius:6px;transition:border-color .3s,box-shadow .3s}
+.box b{position:absolute;top:-30px;inset-inline-start:-2px;background:var(--teal);color:#06343a;font-size:13px;font-weight:600;padding:2px 9px;border-radius:6px;white-space:nowrap;transition:background .3s,color .3s}
+.box.zone{border-style:dashed;border-color:#f5b400}
+.box.zone b{background:#f5b400;color:#3a2a00;top:auto;bottom:-30px}
+.box.hot{border-color:#ff4d4d;box-shadow:0 0 0 4px rgba(255,77,77,.25)}
+.box.hot b{background:#ff4d4d;color:#fff}
+.alert{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:#fff;border-radius:14px;padding:10px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 12px 30px -12px rgba(0,0,0,.45);min-width:480px;font-size:15px}
+.alert .tag{margin-inline-start:auto;font-size:12px;background:#ffe9e9;color:#c62828;border-radius:999px;padding:2px 10px;font-weight:600}
+.alert .meta{color:var(--slate);font-size:13px}
+section{padding:70px 0}
+h2{font-size:36px;line-height:1.3;margin:0 0 10px;text-align:center}
+.sub{color:var(--slate);text-align:center;max-width:680px;margin:0 auto 34px;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}
+.card .k{font-size:13px;color:var(--teal-d);font-weight:700}
+.card h3{margin:6px 0 6px;font-size:21px}
+.card p{margin:0;color:var(--slate);font-size:15.5px}
+.trust{background:var(--mist)}
+.logos{display:flex;flex-wrap:wrap;justify-content:center;gap:34px;align-items:center}
+.logos img{height:34px;filter:grayscale(1);opacity:.75}
+.cta{background:var(--navy);color:#fff;text-align:center;border-radius:26px;padding:50px 24px;margin:0 28px}
+.cta h2{color:#fff}.cta p{color:#c6d3e1;margin:0 0 22px}
+.cta .btn{background:var(--teal);color:#06343a}
+footer{padding:34px 0 50px;color:var(--slate);font-size:13px;text-align:center}
+@media (max-width:820px){.links{display:none}h1{font-size:38px}.cards{grid-template-columns:1fr}.alert{min-width:0;width:92%;font-size:13px}.box b{font-size:11px}}
+</style>
+</head>
+<body>
+<div class="banner">Ailytics تجمع <span class="latin">7.4</span> مليون دولار في جولة تمويل من الفئة A للتوسع في آسيا والمحيط الهادئ والولايات المتحدة والخليج <a href="#">اقرأ الخبر ←</a></div>
+<nav><div class="wrap">
+  <img src="https://www.ailytics.ai/brand/ailytics/ailytics-lockup-v1-on-light.png" alt="Ailytics">
+  <div class="links"><span>الشركة</span><span>حالات الاستخدام</span><span>القطاعات</span><span>المدونة</span></div>
+  <div class="right">
+    <div class="lang"><span class="on">العربية</span><span class="latin">English</span><span>日本語</span></div>
+    <a class="btn" href="#demo">اطلب عرضًا تجريبيًا ←</a>
+  </div>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">مراقبة بالفيديو والذكاء الاصطناعي لمواقع البناء والصناعات الثقيلة</div>
+    <h1>مراقبة السلامة والإنتاجية:<em>انظر إلى ما يهم</em></h1>
+    <p class="lede">تتصل Ailytics بالكاميرات الموجودة لديك، وتنبّه فرق السلامة والموقع فور حدوث مخالفة لمعدات الوقاية، أو دخول منطقة محظورة، أو خطر اصطدام. تعمل خلال أقل من أسبوعين في مواقع البناء والمصانع والموانئ، دون استبدال أي كاميرا.</p>
+    <div class="ctas"><a class="btn" href="#demo">اطلب عرضًا تجريبيًا</a><a class="btn ghost" href="#uses">كل حالات الاستخدام</a></div>
+
+    <div class="demo" id="demo">
+      <img src="https://www.ailytics.ai/media/ailytics/stills/construction-hero.jpg" alt="">
+      <div class="cam"><span class="dot"></span>مباشر · كاميرا <span class="latin">04</span> · الساحة</div>
+      <div class="box zone" id="bz" style="left:36.7%;top:54.4%;width:56.7%;height:22%"><b>منطقة محظورة</b></div>
+      <div class="box" id="bm" style="left:39.6%;top:30%;width:27%;height:27%"><b>حفّارة · تعمل</b></div>
+      <div class="box" id="bw" style="left:5.4%;top:35.5%;width:17.5%;height:57%"><b>عامل · خوذة ✓ · سترة ✓</b></div>
+      <div class="alert"><span class="dot"></span><div><div id="at">خطر اقتراب: عامل قرب الحفّارة</div><div class="meta" id="am">كاميرا 04 · الساحة · قبل ثانيتين</div></div><span class="tag" id="ag">السلامة</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="uses">
+  <div class="wrap">
+    <h2>مصمَّمة لمواقع الخليج</h2>
+    <p class="sub">المشاريع الكبرى في السعودية والإمارات تعمل على مدار الساعة. Ailytics تراقب كل كاميرا في الوقت نفسه، وتُرسل التنبيه إلى الشخص المناسب.</p>
+    <div class="cards">
+      <div class="card"><div class="k">البناء</div><h3>المشاريع الكبرى والأبراج</h3><p>معدات الوقاية، والعمل على الحواف المفتوحة، والاقتراب من الآليات الثقيلة، في كل طابق وكل وردية.</p></div>
+      <div class="card"><div class="k">الموانئ والخدمات اللوجستية</div><h3>الأرصفة والساحات</h3><p>الرافعات الشوكية، والمركبات التي ترجع إلى الخلف، ومناطق التحميل، مع تنبيه فوري عند أي اقتراب خطِر.</p></div>
+      <div class="card"><div class="k">المصانع والطاقة</div><h3>المحطات ومناطق الإنتاج</h3><p>الدخان والحرائق، والدخول غير المصرّح به، والسلوك غير الآمن، ليلًا ونهارًا.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="wrap">
+    <h2>يعتمد عليها روّاد القطاع</h2>
+    <p class="sub">من شركات البناء إلى المطارات والخدمات اللوجستية.</p>
+    <div class="logos">
+      <img src="https://www.ailytics.ai/_next/image?url=%2Fbrand%2Fcustomers%2Fdhl.png&w=256&q=75" alt="DHL">
+      <img src="https://www.ailytics.ai/_next/image?url=%2Fbrand%2Fcustomers%2Fobayashi.png&w=256&q=75" alt="Obayashi">
+      <img src="https://www.ailytics.ai/_next/image?url=%2Fbrand%2Fcustomers%2Flaing.png&w=256&q=75" alt="Laing O'Rourke">
+      <img src="https://www.ailytics.ai/_next/image?url=%2Fbrand%2Fcustomers%2Fcag.png&w=256&q=75" alt="Changi Airport Group">
+      <img src="https://www.ailytics.ai/_next/image?url=%2Fbrand%2Fcustomers%2Fwohhup.png&w=256&q=75" alt="Woh Hup">
+      <img src="https://www.ailytics.ai/_next/image?url=%2Fbrand%2Fcustomers%2Fnatsteel.png&w=256&q=75" alt="NatSteel">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="cta">
+    <h2>كاميراتك موجودة بالفعل. اجعلها ترى ما يهم.</h2>
+    <p>تشغيل خلال أقل من أسبوعين، دون استبدال أي كاميرا.</p>
+    <a class="btn" href="#demo">اطلب عرضًا تجريبيًا</a>
+  </div>
+</section>
+
+<footer class="latin">Unsolicited concept by Dhruv Paleja, not affiliated with Ailytics. Images and logos are Ailytics' own, loaded from ailytics.ai to show the idea. Arabic copy drafted for review by a native speaker. No form on this page collects data.</footer>
+
+<script>
+const A=[
+ {t:'خطر اقتراب: عامل قرب الحفّارة',m:'كاميرا 04 · الساحة · قبل ثانيتين',g:'السلامة',hot:['bw','bm']},
+ {t:'دخول منطقة محظورة أثناء عمل الآلية',m:'كاميرا 04 · الساحة · قبل 5 ثوانٍ',g:'السلامة',hot:['bz']},
+ {t:'معدات الوقاية مكتملة: خوذة وسترة عاكسة',m:'كاميرا 04 · الساحة · الآن',g:'امتثال',hot:[]}
+];
+let i=0;
+function step(){const a=A[i%A.length];document.getElementById('at').textContent=a.t;document.getElementById('am').textContent=a.m;
+ const g=document.getElementById('ag');g.textContent=a.g;g.style.background=a.hot.length?'#ffe9e9':'#e3f7f7';g.style.color=a.hot.length?'#c62828':'#13777a';
+ ['bw','bm','bz'].forEach(id=>document.getElementById(id).classList.toggle('hot',a.hot.includes(id)));i++;}
+step();setInterval(step,2600);
+</script>
+</body>
+</html>
